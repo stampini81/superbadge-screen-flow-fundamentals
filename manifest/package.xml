@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Package xmlns="http://soap.sforce.com/2006/04/metadata">
+    <types>
+        <members>Resource_Management</members>
+        <name>Flow</name>
+    </types>
+    <types>
+        <members>Resource__c</members>
+        <members>Resource__c.Account__c</members>
+        <members>Resource__c.Description__c</members>
+        <members>Resource__c.End_Date__c</members>
+        <members>Resource__c.Primary_Contact__c</members>
+        <members>Resource__c.Primary_Contact_Email__c</members>
+        <members>Resource__c.Primary_Contact_Name__c</members>
+        <members>Resource__c.Resource_Title__c</members>
+        <members>Resource__c.Start_Date__c</members>
+        <members>Resource__c.Target_Audience__c</members>
+        <members>Resource__c.Type__c</members>
+        <name>CustomObject</name>
+    </types>
+    <types>
+        <members>Resource__c.All</members>
+        <name>ListView</name>
+    </types>
+    <types>
+        <members>Hive_Foundation_Logo</members>
+        <name>StaticResource</name>
+    </types>
+    <version>66.0</version>
+</Package>
